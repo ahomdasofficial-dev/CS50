@@ -112,5 +112,89 @@
 # while idx<len(num):
 #     print(num[idx])
 #     idx+=1
-heroes=["ironman","thor",]
-print(heroes)
+  
+
+
+#list or tuple traverse travel one element 
+
+#search for a number x in this tuple using loop 
+n=(1,4,9,16,25,36,49,64,81,100)
+
+# x=49
+
+# i=0
+
+# while i<len(n):
+#     if(n[i]==x):
+#         print("found the loop idx:", i)
+#         i+=1
+# x = 49
+# i = 0
+
+# while i < len(n):
+#     if n[i] == x:
+#         print("found the loop idx:", i)
+#     i += 1
+
+# print("ahom")
+
+#keywords
+#Break
+#used to terminate the loop when encountered
+# print("hello")
+# print("ahom das")
+
+#keywords
+#break
+#used to terminate the loop when encountered
+
+#continue
+#terminates execution in the current iteration adn continues execution of the loop with the next iteration
+
+# i=1
+# while i <=5:
+#     print(i)
+#     if(i==3):
+#         break
+#     i+=1
+# print("end of loop")
+
+#continue terminates execution in the current iteration and continues execution of the loop with the next iteration
+
+
+# i=0
+# while i<=5:
+#     if(i==3):
+#         i+=1
+#         continue #skip
+    
+#     print(i)
+#     i+=1
+
+#loops in python
+#loops are used for sequential traversal. for traversing list string tuples etc.
+# list=[1,2,3]
+# for el in list:
+#     print(el)
+
+
+#else
+#work when loop ends
+#using for 
+#print the elements of the following list using a loop
+# n=[1,4,9,16,25,36,49,64,81,100]
+# x=25
+# idx=0
+# for el in n:
+#     if(el==x):
+#         print("found value x",idx)
+#         idx+=1
+
+
+#range()
+# #range functions returns a sequence of numbers, starting from 0 by default and increments by 1 (by default), and stops before a specified number.
+# seq=range(5)
+# for i in seq:
+#     print(i)
+
+
