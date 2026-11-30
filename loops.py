@@ -265,3 +265,22 @@ n=(1,4,9,16,25,36,49,64,81,100)
    
 #     i+=1
 
+#break and continue
+# i=1
+# while i <=5:
+#     print(i)
+#     if(i==3):
+#         print(i)
+    
+#     i+=1
+
+
+# i=0
+# while i <=5:
+#     if(i==3):
+#         i+=1
+#         continue
+#     print(i)
+#     i+=1
+
+
