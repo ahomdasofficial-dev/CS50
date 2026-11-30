@@ -284,3 +284,61 @@ n=(1,4,9,16,25,36,49,64,81,100)
 #     i+=1
 
 
+#loops in python
+
+#loops are used for sequential trversal. for traversin list, string, tuples etc.
+# nums=[1,2,3]
+
+# for val in nums:
+    # print(val)
+
+
+# veggies=["potato","brinjal","ladyfinger"]
+# for val in veggies:
+#     print(veggies)
+
+# tup=(1,2,3,4,5)
+
+# for num in tup:
+#     print(num)
+
+
+
+# str="apna college"
+# for char in str:
+#     if(char=='o'):
+#         print("o found")
+#         break
+#     print(char)
+
+
+#print the elements of the followiing lsit using a loop:
+# n=[1,4,9,16,25,36,49,64,81,100]
+# for nums in n:
+#     print(nums)
+
+
+#search for a number x in this tuple loop
+# num=[1,4,9,16,25,36,49,64,81,100]
+# x=49
+# for el in num:
+#     if(el==x):
+#         print("number found at idx",idx)
+#         idx
+
+
+
+
+#range()
+#range functions returns a sequence of numbers, starting from 0 by default and increments by 1 (by default), and stops before a specified number.
+
+# seq=(range(5))
+# for el in seq:
+#     print(el)
+
+# i=range(1,5)
+# for el in i:
+#     print(el)
+
+# for i in range(2,10):
+#     print(i)
