@@ -342,3 +342,61 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 # for i in range(2,10):
 #     print(i)
+
+#print numbers from 1 to 100
+# for el in range(1,101):
+#     print(el)
+#print numbers from 100 to 1 
+# for el in range(100,0,-1):
+#     print(el)
+# n=int(input("enter your number"))
+
+# for el in range(10):
+#     print(el*n)
+
+
+#WAP to find the sum of first n numbers (using while)
+
+
+# i=1
+# while i<=10:
+#     print(i)
+#     i+=1
+
+# n=7
+# sum=0
+# for i in range(1,n+1):
+#     sum+=i
+# print("tota sum =15",sum)
+
+
+
+# n=8
+
+# sum=0
+# i=1
+# while i<=n:
+#     sum+=i
+#     i+=
+# print("total sum",sum)
+
+
+# n=1
+# n=2
+# n=3
+# n=4
+# n=5
+# n=6
+# n=7
+
+
+
+
+
+
+
+
+
+
+
+
