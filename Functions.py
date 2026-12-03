@@ -40,7 +40,192 @@
 # print(sum)
 
 
-def cal_sum(a, b):
-    sum=a+b
-    print(sum)
+# def cal_sum(a, b):
+#     sum=a+b
+#     print(sum)
+
+
+
+#functions in python
+#block of statemtns that perform a specific task.
+
+# def calsum(a, b): #here a and b called parameter
+#     sum = a+b
+#     print(sum)
+    
+
+# calsum(1, 2) # here 1 and 2 called argument
+# calsum(2,4)
+# def calc_sum(a, b):
+#     return a + b
+# sum= calc_sum(1,2) #3
+# print(sum)
+
+
+
+#function definition
+
+# def calsum(a,b):
+#     sum=a+b
+#     print(sum)
+#     return sum
+
+# calsum(1,2)
+
+
+
+# def calc_sum(a, b):
+#     sum=a+b
+#     print(sum)
+#     return sum
+
+# (calc_sum("2","3"))
+
+
+
+
+
+
+
+
+
+
+#function defination
+# def cal_sum(a,b):#parametres
+#     return a+b
+
+# sum=cal_sum(1,2)#function call; arguments
+# print(sum)
+
+# def print_hello():
+#     print("hello")
+
+# print_hello()
+# print_hello(
+# )
+
+
+
+#average of 3 numbers
+# def cal_ave(a,b,c):
+#     print((a+b+c)/3)  
+   
+
+
+
+# cal_ave(1,3,4)
+
+
+#Functions in python
+
+#Built in Functions 
+# print("hello world",    "shradha khappra") 
+
+# len()
+# type()
+# range()
+
+
+#user defined function
+
+# def cal_prod(a=1,b=2):
+#     print(a*b)
+#     return(a*b)
+
+# cal_prod(1,4)    #default values 
+
+
+#let's pracice
+
+#waf to print the length of list
+
+# cities=["delhi","gurgaon","noida", "pune", "mumbai"]
+# heroes=["thor","ironman", "shaktiman"]
+
+# def print_len(list):
+#     print(len(list))
+
+# print_len(cities)
+
+
+
+
+#waf to print the element of a list in a single line . (list is the parameter)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#waf to find the factorial of n (n is the parameter)
+# n=5
+# fact =1
+# for i in range(1,n+1):
+#     fact*=1
+# print(fact)
+
+
+
+# def print_hello():
+#     print("hello")
+
+# print_hello()
+# print_hello()
+# print_hello()
+
+
+# def noparameter():
+#     print("hello")
+
+# noparameter()
+
+
+
+#average of 3 numbers
+# def ave(a,b,c):
+#     print((a+b+c)/3)
+
+
+# ave(1,3,5)
+
+
+
+
+# def calc_avg(a,b,c):
+#     sum=a+b+c
+#     ave =sum/3
+
+
+
+#let's practice
+#waf to print the length of list
+
+# a=[1,2,3,4]
+
+# def lenoflist(list):
+#     print(len(list))
+
+
+# def print_list(list):
+#     for item in list:
+#         print(item, end=" ")
+
+# print()
+
+
+#average of 3 numbers
+
+# def ave_num(a,b,c):
+#     print((a+b+c)/3)
+
+
+
 
