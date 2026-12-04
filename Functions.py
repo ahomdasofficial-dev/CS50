@@ -267,4 +267,13 @@
 
 
 
+#database 
 
+#database is collection of data in a format that can be easily accessed (digital)
+
+
+# def fun_name(a,b):
+#     print(a+b)
+
+
+# fun_name(1,2)
