@@ -358,6 +358,15 @@
 
 
 
+# #waf to find the factorial of n (n is the parametre)
+
+
+# n=2
+# factorial=1
+
+# for i in range(1, n+1):
+#     factorial*=i
+# print(factorial)
 
 
 
@@ -365,6 +374,36 @@
 
 
 
+#waf to convert usd to inr
 
 
 
+
+
+
+#write a function input number if nuumber is odd string "odd",even "even"
+
+
+# def odd_or_even(num):
+#     if num%2==0:
+#         return "even"
+#     else:
+#         return "odd"
+
+
+
+# def odd_or_even(number):
+#   if number % 2 == 0:
+#     print( "even")
+#   else:
+#     print("odd")
+
+
+# odd_or_even(3)
+
+
+
+
+
+
+#
