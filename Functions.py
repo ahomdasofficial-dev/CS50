@@ -277,3 +277,94 @@
 
 
 # fun_name(1,2)
+
+
+
+
+
+# def calculate_sum(a,b):
+#     print(a+b)
+#     return
+
+
+
+# calculate_sum(1,2)
+
+
+
+# def print_hello():
+#     print("hello")
+
+
+# print_hello()
+
+
+# def print_hello():
+#     print("hello")
+
+
+#average of 3 numbers
+
+# def average_num(a,b,c):
+#     print((a+b+c)/3)
+
+
+# average_num(1,2,3)
+
+
+
+
+# print("hello", sep=" ")
+# print("hello")
+
+
+#default parametre
+# def cal_prod(a,b):
+#     print(a*b)
+#     return a*b
+
+# cal_prod(1)
+
+
+
+
+# def cal_prod(a,b=2)
+#     print(a*b)
+#     return a*b
+
+# # cal_prod(1)
+
+# #waf to print the length of list.#list is the parametre
+
+# a=[1,2,3,4]
+
+# def lenof_list(list):
+#     print(len(list))
+
+
+# lenof_list(a)
+
+#waf to print the elements of a list in a single line
+
+
+# a=["thor","superman","ironman"]
+
+
+# def single_line(list):
+#     for el in list:
+#         print(el, end=" ")
+
+# single_line(a)
+
+
+
+
+
+
+
+
+
+
+
+
+
