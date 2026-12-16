@@ -659,6 +659,169 @@ n=5
 
 
 
+#Recursion 
+
+#when a funcitoin calls itself repeatedly 
+
+
+# def show(n):
+#     if(n==0):
+#         return
+#     print(n)
+#     show(n-1)
+
+
+#waf to print length of list
+# a=[1,2,3,4]
+# def len_list(list):
+#     print(len(list))
+
+# len_list(a)
+
+
+
+#waf to print elements of a list in a single line (list is the parametre)
+
+# a=[1,2,3,4]
+
+
+
+# def print_list(list):
+#     for item in list:
+#         print(item, end=" ")
+
+
+# print_list(a)
+
+
+
+
+
+# a=[1,2,3,4]
+# def print_list(list):
+#     for el in list:
+#         print(el, end=" ")
+
+
+# print(a)
+
+
+
+
+
+
+
+
+#waf to find factorial of n (n is the parameter)
+
+
+# n=5
+# fact=1
+# for i in range(1,n+1):
+#     fact*=i
+# print(fact)
+
+
+
+
+#waf to find factorial of n 
+# n=5
+# fact=1
+
+# def cal_fact(n):
+#     fact=1
+#     for i in range(1,n+1):
+#         fact*=1
+#     print(fact)
+
+# cal_fact(5)
+
+
+
+
+
+
+#block of statements that perform specific task
+
+
+# def sum_twonum(a,b):
+#     print(a+b)
+
+
+# sum_twonum(3,3)
+
+# def cal_sum(a,b):
+#     sum(a+b)
+#     print(sum)
+
+
+# def cal_prod(a=2,b=2):
+#     print(a*b)
+#     return a*b
+# cal_prod()
+
+
+# n=[1,2,3,4]
+
+# def len_list(list):
+#     print(len(list))
+
+# len_list(n)
+
+
+
+
+
+# n=[1,2,3,4]
+
+# def element_list(list):
+#     for el in list:
+#         print(el, end=" ")
+
+# element_list(n)
+
+        
+
+#waf to find the factorial of n
+
+
+
+# n=5
+# def cal_fact(n):
+#     fact=1
+#     for i in range(1,n+1):
+#         fact*=i
+#     print(fact)
+
+# cal_fact(6)
+
+
+
+
+
+
+
+
+#waf to convert usd to inr
+
+
+# def converter(usd_value):
+#     print(usd_value,"usd=",usd_value*93,"inr")
+
+# converter(5)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
