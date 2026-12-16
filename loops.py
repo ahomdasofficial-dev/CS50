@@ -703,7 +703,10 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 n=5
 
+for i in range(1,n+1):
+    sum+=1
 
+print(sum+1)
 
 
 
@@ -720,6 +723,23 @@ n=5
 
 
 #wap to find the factorial of first n numbers (using for )
+
+# n=5
+# fact=1
+# for i in range(1,n+1):
+#     fact *= i
+# print(fact)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
