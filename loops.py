@@ -642,3 +642,91 @@ n=(1,4,9,16,25,36,49,64,81,100)
 # n=int(input("enter your number"))
 # for mul in range(1,11):
 #     print(n*mul)
+
+
+#pass statement
+
+# for i in range(5):
+#     pass
+
+# print("some useful work")
+
+#wap to find the sum of first n numbers (using while)
+# n=5
+# sum=0
+# i=1
+# while i<=n:
+#     sum+=1
+#     i+=1
+# print("total sum",sum)
+
+
+# #wap to find the sum of first  numbers(using while)
+
+# n=5
+# sum=0
+# i=1
+# while i<=n:
+#     sum+=i
+#     i+=1
+# print("total sum",sum)
+
+
+
+
+# n=5
+# sum=0
+# for num in range(1, n+1):
+#     sum+=num
+# print(sum)
+
+
+
+
+
+
+
+
+# #wap to find the sum of first  numbers(using while)
+# n=5
+# sum=0
+# i=1
+
+# while i<=n:
+#     sum+=i
+#     i+=1
+# print(sum)
+
+
+
+#wap to find the factorial of first n numbers (using for )
+
+n=5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#wap to find the factorial of first n numbers (using for )
+
+
+
+
+
+
+
+
+
+
