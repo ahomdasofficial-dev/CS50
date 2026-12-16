@@ -403,5 +403,145 @@
 
 
 
+# a=5
+# b=10
+# sum=a+b
+# print(sum)
+
+
+
+
+
+# def cal_sum(a, b):
+#     sum=a+b
+#     print(sum)
+#     return sum
+
+
+# cal_sum(1,2)
+
+
+
+
+
+
+
+# def cal_sum(a,b):
+#     return a+b
+
+# sum=cal_sum(1,2)#3 
+
+
+# def calc_sum(a,b): #parametre
+#     return a+b
+# sum=calc_sum(1,2)#function call; arguments
+# print(sum)
+
+
+
+# def print_hello():
+#     print("hello")
+
+# print_hello()
+
+
+
+
+# print(print_hello())
+
+#average the 3 nnumbers
+
+# def ave_num(a,b,c):
+#     print((a+b+c)/3)
+
+# ave_num(1,2,3)
+
+
+
+
+
+# def cal_avg(a,b,c):
+#     sum= a+b+c
+#     avg= sum/3
+#     print(avg)
+#     return avg
+
+
+#functions in python
+
+#built in functions
+
+# print()
+# len()
+# type()
+# range()
+
+
+#user defined function
+
+# # print("hello world")
+
+
+# #useer defined functions
+# print("apna college", "shradha khapra")#sep =" "
+# print("shradha khrapra") #end ="\n"
+
+
+
+
+
+
+#default parametre
+
+# def cal_prod(a,b):
+#     return a+b
+# cal_prod()
+
+
+
+
+
+# def cal_prod(a,b):
+#     print(a*b)
+#     return a*b
+# cal_prod()
+
+
+
+
+#waf a print the length of alist (list is the parameter)
+# cities=["delhi", "gurgaon", "noida"]
+# heroes=["thor", "ironman","captain america"]
+# def print_len(list):
+#     print(list)
+# print(heroes[0], end=" ")
+# print(heroes[1], end=" ")
+# print_len(cities)
+
+
+
+
+# cities=["delhi", "gurgaon", "noida"]
+# heroes=["thor", "ironman", "captain america"]
+
+
+
+# def print_len(list):
+#     print(len(list))
+
+# def print_list(list):
+#     for item
+
+
+
+#waf to print the length of  list
+
+
+# a= [1,2,3]
+
+# def len_list(list):
+#     print(len_list)
+
+
 
 

@@ -389,14 +389,80 @@ n=(1,4,9,16,25,36,49,64,81,100)
 # n=6
 # n=7
 
+#loops in python
+#loops are used to repeat instructions
+
+# while True:
+#     print("hello")
+
+# count=1 
+# while count<=5:
+#     print("hello")
+#     count+=1
+
+# print(count)
 
 
 
 
 
+# i=1
+# while i<=5:
+#     print("hello")
+#     i+=1
+
+
+
+# i=1
+# while i<=100:
+#     print('HELLO')
+#     i+=1
+
+#loops in python
+
+#loops are used to repeat instruction
+
+# i=1
+# while i<=5:
+#     print("hello")
+#     i+=1
+
+# "hello"#hello print 5 times
+
+# count=1
+# while count<=5:
+#     print("hello")
+#     count+=1
+
+# print(count)
+
+# i=1
+# while i <=10000:
+#     print("apna college", i)
+#     i+=1
+
+#print numbers 1 to 5
+
+# i=1
+# while i<=5:
+#     print(i)
+#     i+=1
+# print("loop ended")
+
+
+# i=1
+# while i<=5:
+#     print("hello")
+#     i+=1
 
 
 
 
+# i=1
+# while i<=10000:
+#     print("hello",i)
+#     i+=1
 
 
+#i called iterator
+#loops circle called iteration 
