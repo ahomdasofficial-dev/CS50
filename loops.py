@@ -631,3 +631,14 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+
+
+# for num in range(1,101):
+#     print(num)
+
+# for num in range(100,1,-1):
+#     print(num)
+
+# n=int(input("enter your number"))
+# for mul in range(1,11):
+#     print(n*mul)
