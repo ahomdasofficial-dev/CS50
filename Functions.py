@@ -813,6 +813,26 @@ n=5
 
 
 
+# def number(a):
+#     if(a%2==0):
+#         print("even")
+#     else:
+#         print("odd")
+
+# number(5)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
