@@ -545,3 +545,151 @@
 
 
 
+# def cal_sum(a,b):
+#     sum=a+b
+#     print(sum)
+#     return sum
+
+
+
+# cal_sum(1,3)
+
+
+# def calc_sum(a,b):
+#     return a+b
+# sum=calc_sum(1,2)
+# print(sum)
+
+
+
+# def print_hello():
+#     print("hello")
+
+# print_hello()
+
+
+
+
+
+
+
+# def ave_ofthreenum(a,b,c):
+#     print((a+b+c)/3)
+
+
+# ave_ofthreenum(3,2,3)
+
+
+
+# print("apna college", "shradha khapra")
+
+
+
+# print("shradha khapra")
+
+
+
+# print("apna college",end=" " )
+# print("shradha kharapa")
+
+
+
+# #default parametre
+# def cal_prod(a=3,b=2):
+#     print(a*b)
+#     return a*b
+# cal_prod()
+
+
+
+
+
+#waf to print length of a list
+
+# a=[1,3,4,4,5]
+
+# def len_list(list):
+#     print(len(list))
+
+# len_list(a)
+
+
+
+
+
+#waf to print the elements of list a single line
+
+
+# a=[1,3,3,2,4]
+
+# def print_list(list):
+#     for el in list:
+#         print(el, end=" ")
+# print_list(a)
+
+
+
+
+
+#waf to find the factorial of n(n is the parametre)
+
+    
+
+n=5
+
+# def calfact(n):
+#     fact=1
+#     for i in range(1,n+1):
+#         fact*=i
+#     print(fact)
+
+# calfact(5)
+
+
+
+
+#waf to convert usd to inr
+
+# def usdto_inr(a):
+#     print(a*93)
+
+# usdto_inr(5)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
