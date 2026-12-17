@@ -68,9 +68,34 @@
 
 #recursive function
 
+#recursive relationship
+
+# def fact(n):
+#     if(n==0 or n==1):
+#         return  1
+#     return fact(n-1) *n
+
+# print(fact(4))
 
 
 
 
+# #write recursive function to calculate the sum of first n natural numbers
 
+# n=5
+# sum=0
+
+# def sum_nat_num(n):
+#    if(n==0):
+#       return 0
+
+#    print(n)
+#    return sum_nat_num(n-1)+n
+
+# print(sum_nat_num(19))
+
+# #write recursive function to print all elements in a list.
+# def print_list(list,idx):
+#     print(list[0])
+#     print_list
 
