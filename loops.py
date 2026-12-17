@@ -701,12 +701,12 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 #wap to find the factorial of first n numbers (using for )
 
-n=5
+# n=5
 
-for i in range(1,n+1):
-    sum+=1
+# for i in range(1,n+1):
+#     sum+=1
 
-print(sum+1)
+# print(sum+1)
 
 
 
@@ -730,6 +730,40 @@ print(sum+1)
 #     fact *= i
 # print(fact)
 
+# i=1
+# while i<=5:
+#     print("hello")#i= iterator
+#     i+=1
+
+
+# i=1
+# while i<=5:
+#     print("hello")
+#     i+=1
+
+
+
+# i=1
+# while i<=5:
+#     print(i)
+#     i+=1
+
+
+
+# i=100
+
+# while i>=1:
+#     print(i)
+#     i-=1
+
+
+
+
+
+# i=5
+# while i<6:
+#     print(i)
+#     i-=1
 
 
 
@@ -737,8 +771,72 @@ print(sum+1)
 
 
 
+# tup=(1,2,3,4,5,6,7,8,9)
+# for num in tup:
+#     print(num)
 
 
+# str="apna college"
+# for char in str:
+#     print(char)
+
+
+# n=[1,2,3,4,4]
+# for el in n:
+#     print(n)
+
+# else:
+#     print("end")
+
+
+
+# str="apna college"
+# for char in str:
+#     if(char=='n'):
+#         print("o found")
+#         break
+#     print(char)
+# else:
+#     print("end")
+
+
+
+
+# n=[1,4,9,16,25,36,49,64,81,100]
+
+# for el in n:
+#     print(el)
+
+
+
+# x=19
+
+# n=[1,2,3,4,19]
+# i=0
+# for el in n:
+#     if(el==x):
+#         print("found number x at el:",i)
+
+#     i+=1
+
+
+
+# seq=range(5)
+
+
+
+#range()
+#range functions returns a sequence of numbers, starting from - by default and increments by 1 (by default )and stops before a specified number.
+# print(range(5))
+
+# seq=range(1,5,2)
+# # print(seq[0])
+# # print(seq[1])
+# # print(seq[2])
+# # print(seq[3])
+
+# for i in seq:
+#     print(i)
 
 
 
