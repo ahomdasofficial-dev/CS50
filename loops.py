@@ -840,6 +840,50 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+# for i in range(1,101,2):
+#     print(i)#odd numbers
+
+# for i in range(0,102,2):
+#     print(i)
+
+
+# for i in range(1,101):
+#     print(i)
+
+
+# for i in range(100,0,-1):
+#     print(i)
+
+#pass statement
+#pass is null statement for future code
+
+
+
+
+#wap to find the sum of first n numbers.(using while)
+
+# n=5
+
+# sum=0
+# for i in range(1,n+1):
+#     sum+=i
+
+# print("total sum=",sum)
+
+
+
+# n=5
+# sum=0
+# i=1
+# while i<=n:
+#     sum+=i
+#     i+=1
+# print("total sum", sum)
+
+
+
+
+
 
 
 
