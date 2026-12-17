@@ -905,8 +905,61 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+#Functions in python
+
+#block of statements that perform a specific task
 
 
+# def sumof_twonumber(a,b):
+#     print(a+b)
+
+# sumof_twonumber(1,2)
+
+
+# def calc_sum(a,b):
+#     sum=a+b
+#     print(sum)
+#     return sum
+
+
+
+# calc_sum()
+
+
+#default parametre
+
+# def cal_prod(a=1,b=2):
+#     print( a*b)
+# cal_prod()
+
+
+
+#Waf to print the length of a list
+
+# nums=[1,2,3,4,4]
+
+# def len_list(list):
+#     print(len(list))
+
+
+# len_list(nums)
+
+
+#waf to print the elements of list in a single line 
+
+# n=[1,2,3,4]
+# def element_list(list):
+#     for el in list:
+#         print(el, end=" ")
+
+# element_list(n)
+
+#waf to find the factorial of n
+
+
+# def converter(usd_val):
+#     inr_val=usd_val*83
+#     print(usd_val, "usd=", )
 
 
 
