@@ -886,6 +886,24 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+# n=5
+
+# i=1
+# fact=1
+
+# while i<=n:
+#     fact*=i
+#     i+=1
+# print("Factorial of n",fact)
+
+
+
+# n=5
+# fact=1
+# for i in range(1,n+1):
+#     fact*=i
+
+
 
 
 
