@@ -869,6 +869,120 @@ n=5
 
 # print(print_hello)
 
+# def cal_avg(a,b,c):
+#     sum=a+b+c
+#     avg=sum/3
+#     print(avg)
+#     return avg
+# cal_avg(23,3,4)
+
+
+
+
+
+# #waf print length of list
+
+# n=[1,2,3,4]
+
+# def len_list(list):
+#     print(len(list))
+
+
+# len_list(n)
+
+
+
+#waf to print the elements of a list in a single line
+
+
+# n=[1,2,3,4]
+
+# def el_list(list):
+#     for el in list:
+#         print(el, end=" ")
+
+# el_list(n)
+
+
+
+#waf to find the factorial of n 
+
+
+
+
+# def fact_n(n):
+#     fact=1
+#     for i in range(1,n+1):
+#         fact*=i
+#     print(fact)
+
+# fact_n(5)
+
+
+# n=5
+# def cal_fact(n):
+#     fact=1
+#     for i in range(1,n+1):
+#         fact*=i
+#     print(fact)
+
+# cal_fact(6)
+
+
+#waf to convert usd to inr
+
+
+# def converter 
+
+#waf to print element of list in single line 
+
+# print(heroes[0])
+
+
+
+
+
+#waf find factorial of n 
+
+
+
+
+
+# def fact_n(n):
+#     fact=1
+#     for i in range(1,n+1):
+#         fact*=i
+#     print(fact)
+
+# fact_n(5)
+
+
+
+
+
+
+
+
+# def num_(n):
+#     if (n%2==0):
+#         print("even")
+#     else:
+#         print("odd")
+
+
+# num_(2)
+
+
+
+
+
+#when a function calls itself repeatedly
+
+def show(n):
+    if(n==0):
+        return
+    print(n)
+    show(n-1)
 
 
 
@@ -883,9 +997,7 @@ n=5
 
 
 
-
-
-
+    
 
 
 
