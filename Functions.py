@@ -823,25 +823,51 @@ n=5
 
 
 
+#function is a block of statements that perform a specific task
+
+
+
+# def func_name(a,b,c):
+#     print(a+b+c)
+
+# func_name(3,4,6)
+
+
+
+#reduce redundancy
+
+
+
+# def calc_sum(a,b):
+#     print(a+b)
+# calc_sum(4,5)
+
+
+# def cal_sum(a,b):
+#     return a+b
+# sum=cal_sum(1,2)
+# print(sum)
+
+#function defination 
+
+
+#parameters
+
+#function call
+
+#arguments
+
+
+# def print_hello():
+#     print("hello")
 
 
 
 
+# print_hello
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+# print(print_hello)
 
 
 
