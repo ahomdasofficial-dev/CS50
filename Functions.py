@@ -978,11 +978,87 @@ n=5
 
 #when a function calls itself repeatedly
 
-def show(n):
-    if(n==0):
-        return
-    print(n)
-    show(n-1)
+# def show(n):
+   
+#     print(n)
+#     show(n-1)
+# show()
+    
+   
+
+# def show(n):
+#     if(n==0):
+#         return
+#     print(n)
+#     show(n-1)
+
+# show(5)
+
+
+
+
+
+
+# def show(n):
+#     if(n==0):
+#         return
+#     print(n)
+#     show(n-1)
+
+
+
+#call stack
+
+
+
+
+# def fact(n):
+#     if(n==0 or n==1):
+#         return 1
+#     else:
+#         return n*fact(n-1)
+    
+
+# print(fact(4))
+
+
+#write recusive function to calulate the sum of first n natural numbers
+
+
+# def sum_nat_num(n):
+#     if(n==0):
+#         return 0
+#     return sum_nat_num(n-1)+ n
+
+
+# print(sum_nat_num(5))
+
+
+#write recursive function to print all element in a list
+
+
+# def print_list(list, idx):
+#     print(list[0])
+#     print
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
