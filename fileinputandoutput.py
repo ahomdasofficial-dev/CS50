@@ -58,4 +58,40 @@
 #open a disk file for updating(reading and writing)
 
 
+#with syntax
+
+# with open("demo.txt","a") as f: #alias 
+#     data=f.read()
+#     print(data)
+
+# with open("demo.txt", "w")as f: 
+#     f.write("newdata")
+
+
+
+#deleting a file
+
+#using the os module
+
+#module (like a code library)
+
+
+# import os
+# os.remove("demo.txt")
+
+
+with open("practice.txt","w") as f:
+    f.write("hi everyone\n we are learing file i/o")
+    f.write("using java.\n i like programming using java")
+
+
+
+
+
+
+
+
+
+
+
 
