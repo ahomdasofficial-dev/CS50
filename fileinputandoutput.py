@@ -80,9 +80,9 @@
 # os.remove("demo.txt")
 
 
-with open("practice.txt","w") as f:
-    f.write("hi everyone\n we are learing file i/o")
-    f.write("using java.\n i like programming using java")
+# with open("practice.txt","w") as f:
+#     f.write("hi everyone\n we are learing file i/o")
+#     f.write("using java.\n i like programming using java")
 
 
 
