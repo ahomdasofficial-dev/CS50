@@ -41,11 +41,11 @@
 
 #we have to open a file before reading or writing
 
-f=open("demo.txt", "r")
-data=f.read()
-print(data)
-print(type(data))
-f.close()
+# f=open("demo.txt", "r")
+# data=f.read()
+# print(data)
+# print(type(data))
+# f.close()
 
 
 
@@ -56,3 +56,6 @@ f.close()
 #'b' binary mode
 #'t' text mode(default)
 #open a disk file for updating(reading and writing)
+
+
+
