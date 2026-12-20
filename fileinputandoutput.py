@@ -288,3 +288,23 @@
 #             print("not found")
 
 # word_exist()
+
+
+
+
+
+# def check_word():
+#     word ="learning"
+#     data=True
+#     line_no=1
+#     with open("Practice.txt","r")as f:
+#         while data:
+#             data= f.readline()
+#             if(word in data):
+#                 print(line_no)
+#             line_no +=1
+
+# check_word()
+
+
+
