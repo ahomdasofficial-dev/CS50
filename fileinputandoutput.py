@@ -119,8 +119,17 @@
 #line by line
 
 
-f=open("practice.txt","a")
-f.write("this is a new line\nthen i get into the situation") #overwrites the entire file
+# f=open("practice.txt","a")
+# f.write("this is a new line\nthen i get into the situation") #overwrites the entire file
+# f.close
+
+# f=open("demo.txt","w+")
+# data=f.write("my name is ahom das\n And i am currently doing bca")
+# data1=f.read()
+# print(data1)
+
+
+
 
 
 
