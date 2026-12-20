@@ -87,6 +87,43 @@
 
 
 
+#python can be used to perform opeartions on a file
+
+#typess of all files
+
+#types of files
+
+#text files: .txt, .docx, .log etc.
+
+#binary files: .mp4, .mov, .png, .jpeg etc.
+
+#we have open a file before reading or writing
+
+# f=open("practice.txt", "r")
+# data = f.read()
+# print(data)
+# f.close()
+
+
+
+# f=open("practice.txt","r")
+# data=f.read()
+# print(data)
+
+# line1=f.readline()
+# print(line1)
+# line2=f.readline()
+# print(line2)
+
+
+#line by line
+
+
+f=open("practice.txt","a")
+f.write("this is a new line\nthen i get into the situation") #overwrites the entire file
+
+
+
 
 
 
