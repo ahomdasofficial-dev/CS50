@@ -130,14 +130,55 @@
 
 
 
+# with open("demo.txt","r+")as f:
+#     data=f.read()
+#     f.write("abdc")
+#     print(data)
 
 
 
 
 
+#deleting a file
+
+#using os module
+
+#module (like a code library) is file written by another programmer that generally a function we can use
+
+# import os 
+# os.remove("demo.txt")
+
+
+
+# with open("practice.txt","r")as f:
+#     data=f.read()
+# new_data=data.replace("java","python")
+# print(new_data)
+
+
+#waf that replace all occurrences of "java" with "python " in above file
 
 
 
 
+# def checkforword():
+#     word="learning"
+#     with open("practice.txt","r")as f:
+#         data=f.read()
+#         if (data.find(word) !=-1):
+#           print("found")
+#         else:
+#            print("not found")
 
 
+#waf to find in which line of the file does the word "learning"
+#occur first print =1 if word not found
+
+# def check_word():
+#     word="learning"
+#     data=True
+#     with("practice.txt","r")as f:
+#         while data:
+#             data=f.readline()
+
+        

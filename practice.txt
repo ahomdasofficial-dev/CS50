@@ -1,3 +1,4 @@
-this is a new linethis is a new line
-then i get into the situationthis is a new line
-then i get into the situation
+Hi everyone
+we are learning File i/0
+using java
+I like pgorgramming language java
