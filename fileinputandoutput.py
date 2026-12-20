@@ -202,10 +202,89 @@
 #     print(sum)
 
 
+#function defination
+
+
+# def  calc_sum(a, b):
+#     return a+b
+
+# sum=calc_sum(1, 2) #function call; arguments
+# print(sum)
+
+# def print_hello():
+#     print("hello")
+
+# print_hello()
+
+
+
+#average of 3 numbers
+
+# def calc_avg(a,b,c):
+#     sum=a+b+c
+#     avg=sum/3
+#     print(avg)
+#     return avg
+
+# calc_avg(98,97,95)
 
 
 
 
+#python can be used to perform operations on a file (read , write data)
+
+#test files: .txt,.docx,.log etc.
+#binary files: .mp4,.mov,.png,.jpeg etc.
+
+#python can be used to perform operations on a file (read and write data)
+
+#we have to open  file before reading or writing
+
+# with open("book.txt","rt")as f:
+
+# with open ("practice.txt", "r+") as f:
+   
+#     data = f.read()
+#     print(data)
 
 
 
+#deleting a file
+
+#using the os module
+
+#module (like a code library ) is a file writte by another programmer 
+
+
+
+# import os 
+# os.remove("practice.txt")
+
+
+# with open("Practice.txt","w") as f:
+#     data=f.write("hi everyone\nwe are learning File I/O \nusing Java.\nI like programming Java.")
+#     print(data)
+
+
+
+#waf that replace al occurrence of "java " with "python" in above file
+
+# def java_python():
+#     with open("Practice.txt","r")as f:
+#         Data = f.read()
+#     New_data = Data.replace("Java","python")
+#     print(New_data)
+#     with open("Practice.txt","w")as f:
+#             Data = f.write(New_data)
+
+
+# def word_exist():
+#     with open("practice.txt","r")as f:
+#         data= f.read()
+#         word="learning"
+#         if(data.find(word) !=-1):
+#             print("found")
+#         else:
+#             print("not found")
+
+# word_exist()
