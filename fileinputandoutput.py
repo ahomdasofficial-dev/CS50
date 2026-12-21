@@ -313,3 +313,78 @@
 #Deloitte NLA
 
 
+               #Quant and Logical 
+               #English
+               #Technical Skills
+               #Coding
+               #Total
+
+
+
+
+# def reverse_string(input_string: str) -> str:
+#     """
+#     Function to reverse a given string using for loop.
+#     Args:
+#          input_str(str):The string to be reverse
+#     """
+
+
+
+#loops in python
+
+#loops are used to repeat instructions
+#while loops
+
+# #while condition:
+# i=1
+# while i<=5:
+#     print("hello")
+#     i+=1
+
+# def loop():
+#     i=1
+#     while i<=5:
+#         print("hello")
+#         i+=1
+# loop()
+
+
+# def loop5to100():
+#     i=5
+#     while i<=100:
+#         print(i)
+#         i+=1
+# loop5to100()
+
+
+
+
+# def recursionloop5to100(n):
+    
+#     if(n>100):
+#         return
+#     print(n)
+#     recursionloop5to100(n+1)
+
+# recursionloop5to100(5)  
+  
+
+
+# def fivetoone_num(i):
+    
+#     while i>=1:
+#         print(i)
+#         i-=1
+
+# fivetoone_num(7)
+
+
+
+# def sevento1usingrecursion():
+#     i=7
+#     while i>=1:
+#         print(i)
+#         i-=1
+    
+# sevento1usingrecursion()
