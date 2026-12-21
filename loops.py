@@ -963,3 +963,31 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+
+#
+# def oneto100(n):
+#     while n<=100:
+#         print(n)
+#         n+=1
+
+# oneto100(5)
+
+
+
+# def hunndredto_one(n):
+#     if(n<1):
+#         return
+#     print(n)
+#     hunndredto_one(n-1)
+# hunndredto_one(100)
+  
+
+#print multiplicatoin of a number n
+def multiplicationofn(n):
+    if n<=1:
+        return 1 
+    print(n)
+    return n* multiplicationofn (n-1)
+
+
+multiplicationofn(3)
