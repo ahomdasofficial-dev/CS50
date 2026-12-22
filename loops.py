@@ -1046,3 +1046,50 @@ n=(1,4,9,16,25,36,49,64,81,100)
 # multiplictiontableusingrecursion(6)
 
 
+
+# def element_while(list):
+#     i=0
+#     while i<len(list):
+#         print(list[i])
+#         i+=1
+
+# fruits=["apple","banana","cucumber"]
+
+# element_while(fruits)
+
+
+
+# def element(list):
+#     for el in list:
+#         print(el)
+# n=[1,4,9,16,25,36]
+# element(n)
+
+
+# def print_item(item, i=0):
+#     if(i>=len(item)):
+#         return
+#     print(item[i])
+#     print_item(item,i+1)
+
+
+
+# fruits=["apple","banana","cucumber"]
+
+# print_item(fruits)
+
+
+#search for  number x in this tupe using loop
+
+def searchx():
+    x
+
+
+
+
+
+
+
+
+
+
