@@ -983,11 +983,66 @@ n=(1,4,9,16,25,36,49,64,81,100)
   
 
 #print multiplicatoin of a number n
-def multiplicationofn(n):
-    if n<=1:
-        return 1 
-    print(n)
-    return n* multiplicationofn (n-1)
+# def multiplicationofn(n):
+#     if n<=1:
+#         return 1 
+#     print(n)
+#     return n* multiplicationofn (n-1)
 
 
-multiplicationofn(3)
+# multiplicationofn(3)
+
+#print number from 1 to 100 using recursion
+
+
+# def oneto_hundred(n):
+#     if(n<1):
+#         return 
+#     print(n)
+#     oneto_hundred(n-1)
+    
+# oneto_hundred(99)
+
+
+
+# def print_number():
+#     i=100
+#     while i>=1:
+#         print(i)
+#         i-=1
+
+# print_number()
+
+
+# def multiplicationtable(n):
+#     i=1
+#     while i<=10:
+#         print(i*n)
+#         i+=1
+
+# multiplicationtable(5)
+
+
+
+# def multiplicationtableusingrecurssion(n,i=1):
+#     if(i>10): #stop after 10 
+#         return
+#     print(n*i)
+#     multiplicationtableusingrecurssion(n,i+1)
+
+# multiplicationtableusingrecurssion(6)
+
+
+
+
+
+
+# def multiplictiontableusingrecursion(n,i=1):
+#     if(i>10):
+#         return #base case
+#     print(n*i)
+#     multiplictiontableusingrecursion(n,i+1)
+
+# multiplictiontableusingrecursion(6)
+
+
