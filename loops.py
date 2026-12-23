@@ -1081,8 +1081,27 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 #search for  number x in this tupe using loop
 
-def searchx():
-    x
+# def searchnum(list,i=0):
+#     if(i>=len(list)):
+#         return
+#     print(list[i])
+#     searchnum(list,i+1)
+
+# fruits=["apple","banan","cucumber"]
+
+
+# searchnum(fruits)
+
+
+
+def findx(list, i=0):
+    if(i>len(list)):
+        return``
+    print(list[i])
+    findx(list,i+=1)
+
+
+
 
 
 
