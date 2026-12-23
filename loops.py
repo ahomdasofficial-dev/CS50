@@ -1093,20 +1093,26 @@ n=(1,4,9,16,25,36,49,64,81,100)
 # searchnum(fruits)
 
 
-
-def findx(list, i=0):
-    if(i>len(list)):
-        return``
-    print(list[i])
-    findx(list,i+=1)
-
+# def searchx(list,i=0):
+#     if(i>len(list)):
+#         return
+#     print(list[i])
+#     searchx(list,i+1)
 
 
-
+#loops in python 
 
 
 
+# def searchxnum(list):
+#     for el in list:
+#         print(el, end=" ")
 
+# n=[1,2,3,3,4]
+
+# searchxnum(n)
+
+  
 
 
 
