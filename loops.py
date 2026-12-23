@@ -1114,6 +1114,107 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
   
 
+# def recursion(list, i=0):
+#     if(i>=len(list)):
+#         return
+#     print(list[i])
+#     recursion(list,i+1)
+# n=[1,23,4,5,5]
+
+# recursion(n)
+
+
+
+#search num x in loop
+
+# def numx(list):
+#     x=36
+#     idx=0
+#     while idx <len(list):
+#         if(list[idx]==x):
+#             print("found at idx",idx)
+            
+#         idx+=1
+
+# n=[1,2,4,5,36]
+# numx(n)
+#find x using for loop
+
+# def numx(list,x):
+#     for idx in range(len(list)):
+#         if list[idx]==x:
+#             print("found at idx",idx)
+    
+
+# n=[1,2,3,3,4]
+
+# numx(n,3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
