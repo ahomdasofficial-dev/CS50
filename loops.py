@@ -1152,11 +1152,59 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+# #print from 1 to 100
+
+# def onetohundred(n=100):
+#     if(n<1):
+#         return
+#     print(n)
+#     onetohundred(n-1)
+
+# onetohundred()
+    
+
+# # #print multiplication of n numbers
+
+# def multiplicationofn(n,i=1):
+#     if(i==11):
+#         return
+#     print(n*i)
+#     multiplicationofn(n,i+1)
+    
+
+# multiplicationofn(2)
 
 
 
 
 
+
+
+
+#print element of following list using a loop
+
+# def recursion(list,idx=0):
+#     if(idx>=len(list)):
+#         return
+#     print(list[idx])
+#     recursion(list,idx+1)
+
+# n=[1,2,3,4,5]
+
+# recursion(n)
+
+
+
+
+#search for a number x in this tuple using loop
+
+# def searchxusingwhile(lists,x=25,idx=0):
+#     while idx<len(lists):
+#         if(x==lists[idx]):
+#             print("found at idx",idx)
+#         idx+=1
+# n=[1,2,3,4,4,25]
+# searchxusingwhile(n)
 
 
 
