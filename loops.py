@@ -1255,10 +1255,12 @@ n=(1,4,9,16,25,36,49,64,81,100)
 #wap to find the sum of first n numbers(using while )
 
 
-
-
-
-
+# def sum_of_n_num(n,i=1):
+#     total=0
+#     while i<=n:
+#         print(i*n)
+#         total +=i
+# sum_of_n_num(5)
 
 
 
