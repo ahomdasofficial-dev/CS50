@@ -1223,21 +1223,15 @@ n=(1,4,9,16,25,36,49,64,81,100)
 #     print(i)
 #     i+=1
 
+# def sum_n_numbers(n,sum=0,i=1):
+#     while i<=n:
+#         sum+=i
+#         i+=1
+# sum_n_numbers("total sum=", sum)
 
 
 
-        
-    
-
-
-
-
-
-
-
-
-
-
+#wap to find the factorial of first n numbers (using for)
 
 
 
