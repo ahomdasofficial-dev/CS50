@@ -1212,6 +1212,22 @@ n=(1,4,9,16,25,36,49,64,81,100)
 # n = [1, 2, 3, 3, 36]
 # recursionfindx(n)
 
+#print odd and even
+
+# i=0
+# while i<=5:
+#     print(i)
+#     if(i==3):
+#         i+=1
+#         continue
+#     print(i)
+#     i+=1
+
+
+
+
+        
+    
 
 
 
