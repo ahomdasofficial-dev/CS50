@@ -1252,7 +1252,9 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
-#wap to find the factorial of first n numbers(using for )
+#wap to find the sum of first n numbers(using while )
+
+
 
 
 
