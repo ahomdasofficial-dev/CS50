@@ -1243,11 +1243,16 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 
 
+# n=int(input('enter your number'))
+# for i in range(1,11):
+#     print(n*i)
+
+#pass is nulll statement for nothing
 
 
 
 
-
+#wap to find the factorial of first n numbers(using for )
 
 
 
