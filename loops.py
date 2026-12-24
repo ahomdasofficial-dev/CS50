@@ -1198,16 +1198,13 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 #search for a number x in this tuple using loop
 
-# def searchxusingwhile(lists,x=25,idx=0):
-#     while idx<len(lists):
-#         if(x==lists[idx]):
-#             print("found at idx",idx)
-#         idx+=1
-# n=[1,2,3,4,4,25]
-# searchxusingwhile(n)
+def findx(list,x=36):
+    for idx in list:
+        if(idx==x):
+            print("found x")
+n=[1,2,2,3,36]
 
-
-
+findx(n)
 
 
 
