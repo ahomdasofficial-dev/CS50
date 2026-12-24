@@ -1198,13 +1198,16 @@ n=(1,4,9,16,25,36,49,64,81,100)
 
 #search for a number x in this tuple using loop
 
-def findx(list,x=36):
-    for idx in list:
-        if(idx==x):
-            print("found x")
-n=[1,2,2,3,36]
+# def findx(list,x=36):
+#     for idx in list:
+#         if(idx==x):
+#             print("found x")
+# n=[1,2,2,3,36]
 
-findx(n)
+# findx(n)
+
+
+
 
 
 
